@@ -4,14 +4,14 @@ We proudly present our Team for WASD. This is only a rough structure. In reality
 
 **Developer Team:**
 * Alexander Schrag (as436)
-* Kevin Cipric (
-* Rometh (ru006)
+* Kevin Cipric (kc028)
+* Rometh Umic-Senol (ru006)
 <br>
 
 **Design Team:**
-* Manith Mam (
-* Kimberly Köhnke (
-* Tim Breunig (
+* Manith Mam (mm334)
+* Kimberly Köhnke (kk173)
+* Tim Breunig (tb174)
 <br>
 
 **Projektmanager:**
