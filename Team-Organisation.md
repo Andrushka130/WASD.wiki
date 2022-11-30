@@ -10,7 +10,7 @@ We proudly present our Team for WASD. This is only a rough structure. In reality
 * Manith Mam (
 * Kimberly Köhnke (
 * Tim Breunig (
-
+<br>
 
 **Projektmanager:**
 * André Schwabauer (as439)
