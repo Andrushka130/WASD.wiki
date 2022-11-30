@@ -32,7 +32,11 @@ Our project has four branches:
 * **feature** -> created from **develop** and named after the feature and merged into **develop** afterwards
 * **hotfix** -> created from main branch to fix versions and later merged into **develop** and **main**
 
-### Commits
+### commits
 
+Commit messages:
 
+-git commit -m "[Commit-type] [Issue-Number]: [Message (What did you do in particualar? Sum it up in a few words)]" 
 
+Bad example: -git commit -m "Add #21: fixed a bug"
+Good example: -git commit -m "Feat #21: the player is now able to dodge bullets with SHIFT, gains 2 invincibility frames while dodging"
