@@ -44,4 +44,6 @@ _-git commit -m "[Commit-type] [Issue-Number]: [Message (What did you do in part
 
 ### merge/pull requests
 
-It is not possible for a single member to merge a branch directly. The person needs to make a pull requests with two approvals. For example i finished my feature and now i want to merge it into develop but i am not able to because Github denies it. First i need two approvals from two different team members. Ideally the two team members leave a comment. After that i can merge the branch. 
+It is not possible for a single member to merge a branch directly. The person needs to make a **pull request** with **two approvals**. 
+
+For example i finished my feature and now i want to merge it into develop but i am not able to because Github denies it. First i need two approvals from two different team members. Ideally the two team members leave a comment. After that i can merge the branch. 
