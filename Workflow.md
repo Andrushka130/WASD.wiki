@@ -17,8 +17,9 @@ Consequently, we talk about everyones work in the corresponding week also we exp
 * What must the others do now?
 * Do you else have something to say?
 
-Afterwards we set the issue as done.
+Afterwards we set the issue as done. This means our "sprints" last for around 1 week.
 
 <br>
 
-## Workflow
+## Git Workflow
+
