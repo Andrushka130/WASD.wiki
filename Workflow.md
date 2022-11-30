@@ -9,8 +9,8 @@ One day for a retro perspective. _(Saturdays 14:00/15:00 - 16:00/17:00 or Sunday
 
 Consequently, we talk about everyones work in the corresponding week so we explain it to each other and answer this certain questions:
 
-*Did you have problems?
-*Could you solve the problems?
-*Do you need more time or help?
-*What must the others do now?
-*Do you else have something to say? 
+* *Did you have problems?
+* *Could you solve the problems?
+* *Do you need more time or help?
+* *What must the others do now?
+* *Do you else have something to say? 
