@@ -15,7 +15,7 @@ Consequently, we talk about everyones work in the corresponding week also we exp
 * Could you solve the problems?
 * Do you need more time or help?
 * What must the others do now?
-* Do you else have something to say?
+* Do you have anything else to say?
 
 Afterwards we set the issue as done. This means our "sprints" last for around 1 week.
 
