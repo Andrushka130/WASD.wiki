@@ -50,4 +50,4 @@ For example i finished my feature and now i want to merge it into develop but i 
 
 **Pull request messages:**
 
-example: "Issue #24 is finished: Merge feature/myFeature into develop"
+_example:_ "Issue #24 is finished: Merge feature/myFeature into develop"
