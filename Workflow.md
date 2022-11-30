@@ -1,7 +1,7 @@
 ## Project Management
 
 We use a trimmed-down version of **Scrum** as our project management model.
-We cut down the daily meetings to two meetings in a week:
+We cut down the daily meetings into two meetings per week:
 
 One day for filling up our backlog and prioritize every issue and assign them. _(Thursdays 14:00/15:00 - 16:00/17:00 or Wednesdays 18:00 - 20:00)_
 
