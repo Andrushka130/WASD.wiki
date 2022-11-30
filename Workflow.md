@@ -7,7 +7,7 @@ One day for filling up our backlog and prioritize every issue and assign them. _
 
 One day for a retro perspective. _(Saturdays 14:00/15:00 - 16:00/17:00 or Sundays 11:00 - 13:00)_ 
 
-Consequently, we talk about everyones work in the corresponding week so we explain it to each other and answer this certain questions:
+Consequently, we talk about everyones work in the corresponding week also we explain it to each other and answer this certain questions:
 
 * Did you have problems?
 * Could you solve the problems?
