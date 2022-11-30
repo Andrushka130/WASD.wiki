@@ -34,7 +34,7 @@ Our project has four branches:
 
 ### commits
 
-Commit messages:
+**Commit messages:**
 
 _-git commit -m "[Commit-type] [Issue-Number]: [Message (What did you do in particualar? Sum it up in a few words)]"_ 
 
@@ -46,4 +46,8 @@ _-git commit -m "[Commit-type] [Issue-Number]: [Message (What did you do in part
 
 It is not possible for a single member to merge a branch directly. The person needs to make a **pull request** with **two approvals**. 
 
-For example i finished my feature and now i want to merge it into develop but i am not able to because the project seetings deny it. First i need two approvals from two different team members. Ideally the two team members leave a comment. After that i can merge the branch. 
+For example i finished my feature and now i want to merge it into develop but i am not able to because the project seetings deny it. First i need two approvals from two different team members. Ideally the two team members leave a comment. After that i can merge the branch.
+
+**Pull request messages:**
+
+example: "Issue #24 is finished: Merge feature/myFeature into develop"
