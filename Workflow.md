@@ -27,5 +27,6 @@ We are using git-flow for our project and to connect Unity and GitHub with git-f
 Our project has four branches:
 * main -> used as Master and Release branch (with version tags)
 * develop -> used to develop our porject and to merge it into main with release-tags afterwards
-* feature
-* hotfix
+* feature -> created from **develop** and named after the feature and merged into **develop** afterwards
+* hotfix -> created from main branch to fix versions and later merged into develop and main
+
