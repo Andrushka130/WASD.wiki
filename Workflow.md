@@ -6,7 +6,7 @@ We cut down the daily meetings into two meetings per week:
 One day for filling up our backlog and prioritize every issue and assign them. <br>
 _(Thursdays 14:00/15:00 - 16:00/17:00 or Wednesdays 18:00 - 20:00)_
 
-One day for a retro perspective.
+One day for a retro perspective. <br>
 _(Saturdays 14:00/15:00 - 16:00/17:00 or Sundays 11:00 - 13:00)_ 
 
 Consequently, we talk about everyones work in the corresponding week also we explain it to each other and answer this certain questions:
