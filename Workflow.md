@@ -31,6 +31,7 @@ Our project has four branches:
 * **develop** -> used to **develop** our porject and to merge it into main with release-tags afterwards
 * **feature** -> created from **develop** and named after the feature and merged into **develop** afterwards
 * **hotfix** -> created from main branch to fix versions and later merged into **develop** and **main**
+<br>
 
 ### commits
 
@@ -42,11 +43,15 @@ _-git commit -m "[Commit-type] [Issue-Number]: [Message (What did you do in part
 
 **_Good example:_** -git commit -m "Feat #21: the player is now able to dodge bullets with SHIFT, gains 2 invincibility frames while dodging"
 
+<br>
+
 ### merge/pull requests
 
 It is not possible for a single member to merge a branch directly. The person needs to make a **pull request** with **two approvals**. 
 
 For example i finished my feature and now i want to merge it into develop but i am not able to because the project seetings deny it. First i need two approvals from two different team members. Ideally the two team members leave a comment. After that i can merge the branch.
+
+<br>
 
 **Pull request messages:**
 
