@@ -5,10 +5,12 @@ We proudly present our Team for WASD. This is only a rough structure. In reality
 * Kevin Cipric (
 * Rometh (ru006)
 
+
 **Design Team:**
 * Manith Mam (
 * Kimberly Köhnke (
 * Tim Breunig (
+
 
 **Projektmanager:**
 * André Schwabauer (as439)
