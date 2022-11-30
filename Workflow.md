@@ -38,6 +38,6 @@ Commit messages:
 
 _-git commit -m "[Commit-type] [Issue-Number]: [Message (What did you do in particualar? Sum it up in a few words)]"_ 
 
-_Bad example:_ -git commit -m "Add #21: fixed a bug"
+**_Bad example:_** -git commit -m "Add #21: fixed a bug"
 
-_Good example:_ -git commit -m "Feat #21: the player is now able to dodge bullets with SHIFT, gains 2 invincibility frames while dodging"
+**_Good example:_** -git commit -m "Feat #21: the player is now able to dodge bullets with SHIFT, gains 2 invincibility frames while dodging"
