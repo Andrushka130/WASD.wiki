@@ -23,7 +23,7 @@ Afterwards we set the issue as done. This means our "sprints" last for around 1 
 
 ## Git Workflow
 
-# git-flow
+### git-flow
 
 We are using git-flow for our project and to connect Unity and GitHub with git-flow we make use of GitHub Desktop. <br>
 Our project has four branches:
@@ -32,7 +32,7 @@ Our project has four branches:
 * **feature** -> created from **develop** and named after the feature and merged into **develop** afterwards
 * **hotfix** -> created from main branch to fix versions and later merged into **develop** and **main**
 
-# Commits
+### Commits
 
 
 
